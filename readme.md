@@ -83,7 +83,7 @@ Antes de ingressar neste conteúdo, é necessário possuir conhecimento prévio 
 
 ## 🎯 Objetivos e Resultados Esperados
 
-Após a conclusão do curso/projeto, os estudantes estarão aptos a:
+Após a conclusão do curso/projeto, desenvolvir as principais habilidades:
 
 - Modularizar projetos com maior propriedade
 - Como organizar pensamento lógico e funcional
